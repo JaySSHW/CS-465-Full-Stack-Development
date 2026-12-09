@@ -3,6 +3,7 @@ import { CommonModule } from '@angular/common';
 import { TripDataService } from '../services/trip-data.service';
 import { TripCard } from '../trip-card/trip-card.component';
 import { RouterLink } from '@angular/router';
+import { AuthenticationService } from '../services/authentication.service';
 
 @Component({
   imports: [CommonModule, TripCard, RouterLink],
@@ -13,9 +14,15 @@ import { RouterLink } from '@angular/router';
 export class TripListing implements OnInit {
   trips: Array<any> = [];
 
-  constructor(private tripDataService: TripDataService,
-    private cdr: ChangeDetectorRef
+  constructor(
+    private tripDataService: TripDataService,
+    private cdr: ChangeDetectorRef,
+    private authenticationService: AuthenticationService
   ) { }
+
+  public isLoggedIn(): boolean {
+    return this.authenticationService.isLoggedIn();
+  }
 
   ngOnInit(): void {
     this.tripDataService.getTrips().subscribe({
