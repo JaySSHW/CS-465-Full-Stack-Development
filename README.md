@@ -19,4 +19,14 @@ Throughout the development process, I refactored code to improve functionality, 
 
 ## Testing
 
+Testing a full stack application requires understanding HTTP methods, API endpoints, and security protocols. HTTP methods such as GET, POST, PUT, and DELETE allow applications to retrieve, create, update, and remove information. API endpoints provide specific locations where these request are processed. Throughout this course, I used Postman to test API requests, verify responses, review HTTP status codes, and confirm that the application communicated correctly with the MongoDB database.
 
+Adding security introduced additional testing requirement because protected endpoints require authentication before allowing access to certain functionality. In the final iteration of the application, I implemented secure administrative login authentication using JSON Web Token (JWT). Testing involved verifying login credentials, token handling, protected endpoints, and administrative functionality after successful authentication. I also tested the Angular administrative interface to confirm that administrators could add, edit, and delete trips after logging in. This process helped me understand the importance of testing both successful and unsuccessful requests to ensure that an application functions correctly while protecting sensitive operations.
+
+## Reflection
+
+This course has helped me progress toward my professional goal of becoming a software engineer by providing practical experience in developing a complete full stack web application. Before this course, I had experience with individual programming concepts and application development, but this project helped me understand how frontend development, backend development, databases, APIs, and security work together within a complete application. 
+
+Throughout this course, I developed skills in JavaScript, NOde.js, Express, Angular, MongoDB, Mongoose, RESTful API development, authentication, and application testing. I also strengthened my understanding of software architecture, separation of concerns, reusable components, troubleshooting, and version control using Git and GitHub. These skills will help me become a more marketable candidate by demonstrating my ability to develop, test, maintain, and secure full stack web applications.
+
+With my previous experiences in management and entrepreneurship, I can combine my business knowledge, problem-solving abilities, and technical skills to better understand organizational needs and develop practical software solutions. Completing the Travlr Getaways project has increased my confidence in full stack development and provided me with a valuable project to showcase to potential employers through my professional portfolio.
